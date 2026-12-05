@@ -20,21 +20,27 @@ jobs:
     if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     steps:
-      - name: Render account metrics
+      - name: Render most used languages
         uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           user: ${{ github.repository_owner }}
-          filename: profile-metrics/account.svg
-          base: header, activity, community, repositories
-          config_timezone: Asia/Kolkata
-      - name: Render six-month commit calendar
-        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          user: ${{ github.repository_owner }}
-          filename: profile-metrics/calendar.svg
+          filename: profile-metrics/languages.svg
           base: ""
-          plugin_isocalendar: "yes"
-          plugin_isocalendar_duration: half-year
+          plugin_languages: "yes"
+          plugin_languages_limit: 6
+          plugin_languages_details: percentage
+          plugin_languages_ignored: html, css, batchfile
           config_timezone: Asia/Kolkata
+
+      # Add this back in a couple of months, once you've been committing regularly:
+      # - name: Render six-month commit calendar
+      #   uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+      #   with:
+      #     token: ${{ secrets.GITHUB_TOKEN }}
+      #     user: ${{ github.repository_owner }}
+      #     filename: profile-metrics/calendar.svg
+      #     base: ""
+      #     plugin_isocalendar: "yes"
+      #     plugin_isocalendar_duration: half-year
+      #     config_timezone: Asia/Kolkata
