@@ -1,6 +1,10 @@
-## Hi, I'm Akhil 👋
+<div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=AkhilJoji20&color=blue)
+# Hi, I'm Akhil 👋
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=ECE+student+%7C+AI%2FML;Cryptography+%26+Security+honours;QA+tester+%7C+Python+automation;Building+AI+agents)](https://github.com/AkhilJoji20)
+
+</div>
 
 B.Tech student in Electronics and Computer Engineering (AI/ML) at Christ University, Bengaluru, with Honours in Cryptography and Security. I also freelance as a QA tester, doing manual testing and Python automation for web and mobile apps.
 
@@ -16,7 +20,7 @@ A sandboxed installer for Python packages that guards against supply-chain attac
 
 ### End-to-End Encrypted Chat
 
-A command-line chat app in Python. The two sides agree on a key with Diffie-Hellman and HKDF, then encrypt every message with AES-GCM. → [repo](https://github.com/AkhilJoji20/e2ee-chat)
+A command-line chat app in Python. The two sides agree on fresh keys with X25519, prove who they are with Ed25519 signatures, and encrypt every message and file with AES-256-GCM. → [repo](https://github.com/AkhilJoji20/e2ee-chat)
 
 ### GameState Blockchain Validator
 
@@ -28,17 +32,11 @@ A footstep energy harvester using piezo sensors and an Arduino, two-way underwat
 
 ## Tech
 
-**Languages:** Python · Java · C/C++ · SQL · TypeScript
-**ML / data:** scikit-learn · XGBoost · TensorFlow · Pandas · Streamlit
-**Web:** FastAPI · Next.js · WordPress
-**Testing:** Manual QA · Python automation
-**Hardware:** Arduino · ESP32 · 8051 · ARM
+[![Skills](https://skillicons.dev/icons?i=py,java,c,cpp,ts,mysql,sklearn,tensorflow,opencv,fastapi,nextjs,wordpress,selenium,docker,git,linux,arduino,matlab&perline=9)](https://skillicons.dev)
 
-## GitHub activity
+## Languages I code in
 
-![Six-month isometric GitHub commit calendar](./profile-metrics/calendar.svg)
-
-![GitHub account metrics](./profile-metrics/account.svg)
+![Most used languages](./profile-metrics/languages.svg)
 
 ---
 
